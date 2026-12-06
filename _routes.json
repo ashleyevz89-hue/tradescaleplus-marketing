@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "description": "functions/_middleware.js (the AIs that read this website) runs on pages and agent files only, never on images, films, styles or scripts.",
+  "include": ["/*"],
+  "exclude": ["/assets/*", "/archive/*", "/hero.mp4", "/hero-scrub.mp4", "/hero-poster.jpg", "/og-card.png", "/favicon.ico", "/3bcdb7fb6a19e7528a9ebd5f667f0f02.txt"]
+}
