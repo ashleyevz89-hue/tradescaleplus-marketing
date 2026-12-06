@@ -1,0 +1,15 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "TradeScale Plus",
+    "domain": "tradescaleplus.com"
+  },
+  "apis": [
+    {
+      "type": "mcp",
+      "url": "https://demo.tradescaleplus.com/connector/tradescale-motors",
+      "description": "TradeScale Motors, the live demonstration of our AI Website Agent on a sample car dealer: search its cars, read each car's details, compare cars and ask to book a test drive."
+    }
+  ],
+  "web": {}
+}
