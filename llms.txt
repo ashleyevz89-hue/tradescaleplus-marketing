@@ -57,6 +57,7 @@ Some pages are drawn by JavaScript, which ChatGPT cannot normally read. On 1 Nov
 
 ## Guides and free tools
 
+- How to add AI to an existing website without rebuilding it (the four ways, five things to check first, the steps): https://tradescaleplus.com/add-ai-to-an-existing-website
 - How to make your website interactive with AI (what it means, and five things to look for): https://tradescaleplus.com/make-your-website-interactive
 - Rightmove and Autotrader now have AI search. Does your website?: https://tradescaleplus.com/ai-search-on-your-website
 - How to get your stock found by ChatGPT and other AI assistants: https://tradescaleplus.com/get-found-by-chatgpt
